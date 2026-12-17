@@ -57,7 +57,7 @@ Consistent page layout, highlight colours for key stories, tooltips, alt text on
 | --- | --- |
 | `P1_Opal_Recovery.pbix` | The Power BI report (open with Power BI Desktop) |
 | `P1_Opal_Recovery.pdf` | PDF export of all report pages |
-| `Screenshots/` | Images of each page and the mobile layout |
+| `1_Overview.png to 05_Mobile_Overview.png` | Images of each page and the mobile layout |
 
 ## Data source
 
