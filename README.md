@@ -4,7 +4,7 @@ A Power BI report that answers one question: **has Sydney's public transport rec
 
 Built with public Opal trip data from Transport for NSW (July 2016 to June 2024).
 
-![Overview page](Screenshots/01_Overview.png)
+![Overview page]/01_Overview.png)
 
 ## Key findings
 
